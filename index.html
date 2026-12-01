@@ -8,7 +8,6 @@
 </head>
 <body>
 
-    
     <header>
         <div class="header-info">
             <h1>InnovaBet</h1>
@@ -21,7 +20,8 @@
             <a href="#Inicio">Inicio</a> | 
             <a href="#Servicios">Servicios</a> | 
             <a href="#Nosotros">Nosotros</a> | 
-            <a href="#Contacto">Contacto</a>
+            <a href="#Contacto">Contacto</a> | 
+            <a href="php/login.php">Iniciar sesión</a>
         </nav>
     </header>
 
@@ -31,6 +31,15 @@
             <p>En <b>InnovaBet</b> ofrecemos soluciones digitales diseñadas para ayudar a estudiantes, emprendedores y pequeñas organizaciones a aprovechar la tecnología y convertir sus ideas en proyectos reales.</p>
             <br>
             <p>Nuestro objetivo es ofrecer soluciones <i>tecnológicas, prácticas y accesibles</i>.</p>
+
+            <div class="widget-clima">
+                <img id="clima-icono" src="" alt="Ícono del clima">
+                <div>
+                    <p id="clima-ubicacion" class="clima-ciudad">Detectando ubicación...</p>
+                    <p id="clima-temp" class="clima-temp">-- °C</p>
+                    <p id="clima-humedad" class="clima-humedad">Humedad: --%</p>
+                </div>
+            </div>
         </section>
 
         <section id="Servicios">
@@ -112,7 +121,7 @@
             
             <div class="caja">
                 <h3>¿Quiénes Somos?</h3>
-                <p>InnovaBet es una institución tecnológica ficticia dedicada al desarrollo de soluciones digitales. Nuestro equipo está interesado en el software, las redes, el soporte técnico y las nuevas tecnologías. Trabajamos para ofrecer servicios claros, prácticos y adaptados a las necesidades de cada proyecto. Nuestro propósito es apoyar principalmente a estudiantes, emprendedores y pequeños negocios que buscan utilizar la tecnología para desarrollar sus ideas y mejorar sus actividades.</p>
+                <p>InnovaBet es una institución tecnológica ficticia dedicada al desarrollo de soluciones digitales. Nuestro equipo está interesado en el software, el soporte técnico y las nuevas tecnologías. Trabajamos para ofrecer servicios claros, prácticos y adaptados a las necesidades de cada proyecto. Nuestro propósito es apoyar principalmente a estudiantes, emprendedores y pequeños negocios que buscan utilizar la tecnología para desarrollar sus ideas y mejorar sus actividades.</p>
             </div>
             
             <div class="caja">
@@ -142,18 +151,18 @@
             <p>Completa el siguiente formulario y un asesor de InnovaBet se pondrá en contacto contigo.</p>
             <br>
             
-            <form action="#" method="get">
+            <form action="php/procesar.php" method="post">
                 <label for="Nombre">Nombre Completo:</label><br>
-                <input type="text" id="Nombre" required><br><br>
+                <input type="text" name="nombre" id="Nombre" required><br><br>
 
                 <label for="Correo">Correo Electrónico:</label><br>
-                <input type="email" id="Correo" required><br><br>
+                <input type="email" name="correo" id="Correo" required><br><br>
 
                 <label for="Telefono">Teléfono:</label><br>
-                <input type="tel" id="Telefono" required><br><br>
+                <input type="tel" name="telefono" id="Telefono" required><br><br>
 
                 <label for="servicio">Tipo de Servicio:</label><br>
-                <select id="servicio" required>
+                <select name="servicio" id="servicio" required>
                     <option value="">--Selecciona un servicio--</option>
                     <option value="Web">Desarrollo web</option>
                     <option value="Mantenimiento">Mantenimiento de computadoras</option>
@@ -163,16 +172,19 @@
                 </select><br><br>
 
                 <label for="Mensaje">Mensaje:</label><br>
-                <textarea id="Mensaje" rows="4" cols="40" required></textarea><br><br>
+                <textarea name="mensaje" id="Mensaje" rows="4" cols="40" required></textarea><br><br>
 
                 <input type="submit" value="Enviar solicitud">
                 <input type="reset" value="Limpiar">
             </form>
         </section>
     </main>
+
     <footer> 
         <p>© 2026 InnovaBet. Todos los derechos reservados.</p>
     </footer>
-  <script src="script.js" defer></script>
+
+    <script src="js/script.js" defer></script>
+    <script src="js/geolocalizacion.js" defer></script>
 </body>
 </html>

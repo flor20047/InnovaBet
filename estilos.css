@@ -128,4 +128,39 @@ footer {
     padding: 15px;
     margin-top: 30px;
     border-top: 2px solid #71b280;
+
+
+    /* Widget de Geolocalización y Clima */
+.widget-clima {
+    background-color: #0e3a47;
+    border: 1px solid #71b280;
+    padding: 12px 15px;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.widget-clima img {
+    width: 50px;
+    height: 50px;
+    display: none;
+}
+
+.clima-ciudad {
+    color: #71b280;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.clima-temp {
+    font-size: 1.15rem;
+    font-weight: bold;
+    margin: 2px 0;
+}
+
+.clima-humedad {
+    font-size: 0.85rem;
+    color: #cccccc;
+}
 }
